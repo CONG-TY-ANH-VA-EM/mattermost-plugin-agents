@@ -51,7 +51,7 @@
     "eslint-plugin-react": "7.37.4",
     "eslint-plugin-react-hooks": "4.6.2",
     "identity-obj-proxy": "3.0.0",
-    "webpack": "5.98.0",
+    "webpack": "5.105.0",
     "webpack-cli": "5.1.4"
   },
   "dependencies": {
